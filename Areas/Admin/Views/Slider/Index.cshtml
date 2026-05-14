@@ -1,0 +1,27 @@
+﻿@using Test.Models
+@model List<Slider>
+<div class="container">
+    <table>
+        <thead>
+        <td>Id</td>
+        <td>Name</td>
+        <td>Image</td>
+        <td>Description</td>
+        <td>Price</td>
+        </thead>
+        <tbody>
+            @foreach (var slider in Model)
+            {
+                <tr>
+                    <td>@slider.Id</td>
+                    <td>@slider.Name</td>
+                    <td>@slider.Image</td>
+                    <td>@slider.Description</td>
+                    <td>@slider.Price</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+

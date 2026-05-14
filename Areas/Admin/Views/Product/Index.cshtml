@@ -1,0 +1,33 @@
+﻿@using Test.Models
+@model List<Product>
+<div class="container">
+    <table>
+        <thead>
+        <td>Id</td>
+        <td>Name</td>
+        <td>Description</td>
+        <td>ImageUrl</td>
+        <td>Price</td>
+        <td>DisPrice</td>
+        <td>CategoryId</td>
+        <td>Category</td>
+        </thead>
+        <tbody>
+            @foreach (var product in Model)
+            {
+                <tr>
+                    <td>@product.Id</td>
+                    <td>@product.Name</td>
+                    <td>@product.Description</td>
+                    <td>@product.ImageUrl</td>
+                    <td>@product.Price</td>
+                    <td>@product.DisPrice</td>
+                    <td>@product.CategoryId</td>
+                    <td>@product.Category</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+
