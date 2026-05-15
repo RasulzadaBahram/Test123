@@ -30,11 +30,16 @@ namespace Test.Areas.Admin.Controllers
         {
             var category = new Category
             {
-                Name = vm.NameVM
+                Name = vm.CategoryName
             };
             await _context.Categories.AddAsync(category);
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
+        }
+        public IActionResult Delete(int id) 
+        {
+
+            return View();
         }
 
     }

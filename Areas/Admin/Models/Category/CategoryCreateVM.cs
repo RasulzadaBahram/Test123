@@ -2,6 +2,6 @@
 {
     public class CategoryCreateVM
     {
-        public string NameVM { get; set; }
+        public string CategoryName { get; set; }
     }
 }
